@@ -156,35 +156,53 @@ header a:hover {
 
 /* --- ÖVNING 2: Centrerad Header --- */
 .header-2 {
-
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 15px;
 }
 
 .nav-list-2 {
-
+display: flex;
+flex-direction: row;
+gap:24px;
+flex-wrap: wrap;
+justify-content: center;
+list-style: none;
 }
 
 
 /* --- ÖVNING 3: Tre-delad Header --- */
 .header-3 {
-
+display: flex;
+justify-content: space-between;
+align-items: center;
 }
 
 .nav-list-3 {
-
+display: flex;
+flex-direction: row;
+gap:20px;
+list-style: none;
 }
 
 
 /* --- ÖVNING 4: Sidfot --- */
 .footer-columns {
-
+display: flex;
+gap: 30px;
+flex-wrap: wrap;
 }
 
 .footer-col {
-
+flex:1;
+min-width: 180px;
 }
 
 .footer-bottom {
-
+display: flex;
+justify-content: space-between;
+align-items: center;
 }
 
 .legal-links {
