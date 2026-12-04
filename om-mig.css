@@ -112,3 +112,53 @@ padding:0;
 }
    
 
+@media screen and (min-width: 600px) and (max-width: 900px) {
+    .navbar{
+        flex-direction: column;
+        gap: 20px;
+        padding: auto;
+    }
+
+    .navlinks {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .navlinks a {
+        text-align: center;
+        display: block;
+        padding: 12px;
+        background-color: (30, 97, 99);
+
+    }
+    * {flex-direction: column;
+    
+    }
+ 
+}
+@media screen and (max-width: 400px) {
+    .navbar{
+        flex-direction: column;
+        gap: 20px;
+        padding: auto;
+    }
+
+    .navlinks {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .navlinks a {
+        text-align: center;
+        display: block;
+        padding: 12px;
+        background-color: (30, 97, 99);
+
+    }
+    * {flex-direction: column;
+    
+    }
+ 
+}
